@@ -1,0 +1,26 @@
+{"id": "fac-01", "problem": "Factor: x**2 + 5*x + 6", "ground_truth": "(x + 2)*(x + 3)", "category": "factorization"}
+{"id": "fac-02", "problem": "Factor: x**2 - 9", "ground_truth": "(x - 3)*(x + 3)", "category": "factorization"}
+{"id": "fac-03", "problem": "Factor: x**2 + 7*x + 12", "ground_truth": "(x + 3)*(x + 4)", "category": "factorization"}
+{"id": "fac-04", "problem": "Factor: 2*x**2 + 7*x + 3", "ground_truth": "(x + 3)*(2*x + 1)", "category": "factorization"}
+{"id": "fac-05", "problem": "Factor: x**2 - 5*x + 6", "ground_truth": "(x - 3)*(x - 2)", "category": "factorization"}
+{"id": "fac-06", "problem": "Factor: x**2 - 4*x + 4", "ground_truth": "(x - 2)**2", "category": "factorization"}
+{"id": "lin-01", "problem": "Solve for x: 2*x + 3 = 7", "ground_truth": "2", "category": "linear"}
+{"id": "lin-02", "problem": "Solve for x: 3*x - 5 = 10", "ground_truth": "5", "category": "linear"}
+{"id": "lin-03", "problem": "Solve for x: 5*x + 2 = 17", "ground_truth": "3", "category": "linear"}
+{"id": "lin-04", "problem": "Solve for x: 4*x - 8 = 0", "ground_truth": "2", "category": "linear"}
+{"id": "lin-05", "problem": "Solve for x: x/2 + 3 = 7", "ground_truth": "8", "category": "linear"}
+{"id": "quad-01", "problem": "Solve for x: x**2 - 5*x + 6 = 0, give the larger root", "ground_truth": "3", "category": "quadratic"}
+{"id": "quad-02", "problem": "Solve for x: x**2 - 5*x + 6 = 0, give the smaller root", "ground_truth": "2", "category": "quadratic"}
+{"id": "quad-03", "problem": "Solve for x: x**2 - 9 = 0, give the positive root", "ground_truth": "3", "category": "quadratic"}
+{"id": "quad-04", "problem": "Solve for x: x**2 + 6*x + 9 = 0, give the larger root", "ground_truth": "-3", "category": "quadratic"}
+{"id": "quad-05", "problem": "Solve for x: x**2 - 7*x + 12 = 0, give the larger root", "ground_truth": "4", "category": "quadratic"}
+{"id": "simp-01", "problem": "Simplify: 2*x + 3*x", "ground_truth": "5*x", "category": "simplification"}
+{"id": "simp-02", "problem": "Simplify: x**2 * x**3", "ground_truth": "x**5", "category": "simplification"}
+{"id": "simp-03", "problem": "Simplify: 3*(x + 4) - 2*x", "ground_truth": "x + 12", "category": "simplification"}
+{"id": "simp-04", "problem": "Simplify: (x**2 + 2*x)/x", "ground_truth": "x + 2", "category": "simplification"}
+{"id": "simp-05", "problem": "Simplify: (x**2 - 1)/(x - 1)", "ground_truth": "x + 1", "category": "simplification"}
+{"id": "exp-01", "problem": "Expand: (x + 2)*(x + 3)", "ground_truth": "x**2 + 5*x + 6", "category": "expansion"}
+{"id": "exp-02", "problem": "Expand: (x - 1)*(x + 5)", "ground_truth": "x**2 + 4*x - 5", "category": "expansion"}
+{"id": "exp-03", "problem": "Expand: (x + 3)**2", "ground_truth": "x**2 + 6*x + 9", "category": "expansion"}
+{"id": "exp-04", "problem": "Expand: 2*(x + 4)", "ground_truth": "2*x + 8", "category": "expansion"}
+{"id": "exp-05", "problem": "Expand: (x - 2)*(2*x + 1)", "ground_truth": "2*x**2 - 3*x - 2", "category": "expansion"}
